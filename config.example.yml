@@ -1,0 +1,33 @@
+pubmed:
+  search_query: >
+    (
+      ("microelectrode array"[Title/Abstract] OR MEA[Title/Abstract] OR
+      "multi-electrode array"[Title/Abstract])
+      AND
+      ("neuronal culture"[Title/Abstract] OR "neural culture"[Title/Abstract] OR
+      "cultured neurons"[Title/Abstract])
+    )
+    OR
+    (
+      (PDMS[Title/Abstract] OR microfluidics[Title/Abstract] OR
+      microchannel[Title/Abstract] OR "surface modification"[Title/Abstract])
+      AND
+      ("in vitro"[Title/Abstract] OR electrophysiology[Title/Abstract])
+      AND
+      (neuronal[Title/Abstract] OR neural[Title/Abstract])
+    )
+  lookback_days: 30
+
+zotero:
+  library_type: user
+  library_id: "123456"
+  collection_key: ABCDEFGH
+
+annotation:
+  minimum_relevance_score: 3
+  max_results: 25
+  codex_backend: mock
+  codex_model: gpt-5.3-codex
+
+dry_run: true
+data_dir: data
